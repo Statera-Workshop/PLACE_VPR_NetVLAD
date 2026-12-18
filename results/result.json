@@ -1,0 +1,17 @@
+{
+ "name": "place_netvlad",
+ "group": "PLACE",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the untrained head",
+ "metric": "recall@1 (5 m)",
+ "value": 0.993,
+ "chance": 0.9344,
+ "first10_loss": 0.07244,
+ "last10_loss": 0.00014,
+ "gpu_h": 0.02,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-18 13:09",
+ "notes": "2301 train / 854 query / 854 database frames; steps 3000"
+}
